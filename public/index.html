@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube comments</title>
+    <link rel="stylesheet" href="./styles.css" type="text/css" />
+    <script defer src="./index.js"></script>
+</head>
+<body>
+    <div id="main">
+        <div id="topButtons">
+            <button id="filterButton">Filter</button>
+            <button id="nextButton">Next</button>
+        </div>
+        <div id="wedsiteTitle">
+            <h1 id="websiteTitleText">Guess the youtube video</h1>
+        </div>
+        <div id="filterDiv">
+            <div id="categories">
+                <button class="categoryButton" id="political">Political</button>
+                <button class="categoryButton" id="gaming">Gaming</button>
+                <button class="categoryButton" id="music">Music</button>
+                <button class="categoryButton" id="youtubers">Youtubers</button>
+                <button class="categoryButton" id="memes">Memes</button>
+                <button class="categoryButton" id="movies">Movies</button>
+                <button class="categoryButton" id="tvShows">Tv shows</button>
+                <button class="categoryButton" id="cringe">Cringe</button>
+                <button class="categoryButton" id="canada">Canada</button>
+                <button class="categoryButton" id="misc">Misc</button>
+            </div>
+            <button id="applyButton">Apply</button>
+            <button id="closeButton">Close</button>
+        </div>
+        <div id="guessingArea">
+            <div id="comment">
+                <div id="commentTextDiv">
+                    <picture id="commentPicture">
+                        <img src="./images/what.jpg" id="authorThumbnail">
+                    </picture>
+                    <div id="authorSection">
+                        <a id="commentAuthor" target="_blank">hi
+                        </a>
+                        <p id="commentTime">1 year ago</p> 
+                    </div>
+                    <p id="commentText">
+                        h
+                    </p>
+                    <div id="ratings">
+                        <img src="./images/like.png" id="likeButton" class="ratingImage">
+                        <p id="likeCount">1</p>
+                        <img src="./images/like.png" id="dislikeButton" class="ratingImage">
+                    </div>
+                </div>
+            </div>
+            <div id="videos">
+                <div class="video" id="video1">
+                    <button id="button1" class="button">
+                        <span id="span">
+                            <picture id="picture1">
+                                <img src="./images/what.jpg" class="thumbnail">
+                            </picture>
+                            <img src="./images/what.jpg" class="videoAuthorThumbnail">
+                            <a class="title" target="_blank">
+                                h
+                            </a>
+                            <a class="author" target="_blank">h</a>
+                            <p class="videoInfo">h</p>
+                        </span>
+                    </button>
+                </div>
+                <div class="video" id="video2">
+                    <button id="button2" class="button">
+                        <span id="span">
+                            <picture id="picture2">
+                                <img src="./images/what.jpg" class="thumbnail">
+                            </picture>
+                            <img src="./images/what.jpg" class="videoAuthorThumbnail">
+                            <a class="title" target="_blank">
+                             h
+                            </a>
+                            <a class="author" target="_blank">h</a>
+                            <p class="videoInfo">h</p>
+                        </span>
+                    </button>
+                </div>
+                <div class="video" id="video3">
+                    <button id="button3" class="button">
+                        <span id="span">
+                            <picture>
+                                <img src="./images/what.jpg" class="thumbnail">
+                            </picture>
+                            <img src="./images/what.jpg" class="videoAuthorThumbnail">
+                            <a class="title" target="_blank">h
+                            </a>
+                            <a class="author" target="_blank">h</a>
+                            <p class="videoInfo">h</p>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <p id="loadingText">Loading new comment...</p>
+    </div>
+    
+</body>
+</html>
